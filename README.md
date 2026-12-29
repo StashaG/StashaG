@@ -4,11 +4,13 @@
 
 <h3 align="center">Software Engineer in Atlanta, GA</h3>
 
-- 👩🏽‍💻 I successfully completed the Zero to Merge Incubator, a four-week intensive program designed by the [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/). The program equips participants with the skills and knowledge required to work on various cloud native open source projects and effectively engage with CNCF project maintainers, identify challenges within the cloud native ecosystem, collaborate on open GitHub issues, and contribute through Pull Requests (PRs). 
 
+- 👩🏽‍💻 I am participating in a DevSecOps Technical Accelerator Program - gaining skills in DevSecOps fundamentals in Infrastructure - Linux,    Automation (CI/CD) - Ansible & Terraform, Python, Cloud, Security, DevOps, and Agile methodologies that will enable frequent delivery of value to customers.
 - 👩🏽‍💻 I’m currently studying for the AWS Solutions Architect Exam.
 - 👩🏽‍💻 I’m currently enjoying learning DevSecOps concepts, automation, working with AI agents, and building Python 🐍 projects.
 - 🌱 Looking forward to learning more Linux next and building my own home lab.
+- 👩🏽‍💻 I successfully completed the Zero to Merge Incubator, a four-week intensive program designed by the [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/). The program equips participants with the skills and knowledge required to work on various cloud native open source projects and effectively engage with CNCF project maintainers, identify challenges within the cloud native ecosystem, collaborate on open GitHub issues, and contribute through Pull Requests (PRs). 
+
 - 🙋🏽‍♀️ Pronouns: she/her
 - 📧 Email: stacey.graham1106@gmail.com
 

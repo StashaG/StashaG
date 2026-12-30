@@ -2,17 +2,25 @@
 
 ### <h3 align="center">Hey there 👋🏽 I'm Stacey</h3>
 
-<h3 align="center">Software Engineer in Atlanta, GA</h3>
+<h3 align="center"> QA Engineer in Atlanta, GA</h3>
 
 
-- 👩🏽‍💻 I am participating in a DevSecOps Technical Accelerator Program - gaining skills in DevSecOps fundamentals in Infrastructure - Linux,    Automation (CI/CD) - Ansible & Terraform, Python, Cloud, Security, DevOps, and Agile methodologies that will enable frequent delivery of value to customers.
-- 👩🏽‍💻 I’m currently studying for the AWS Solutions Architect Exam.
-- 👩🏽‍💻 I’m currently enjoying learning DevSecOps concepts, automation, working with AI agents, and building Python 🐍 projects.
-- 🌱 Looking forward to learning more Linux next and building my own home lab.
+IT professional with 10+ years of experience in technology, expanding my skills in DevSecOps, Automation, and Cloud Engineering.
+
+🔧 **Currently building skills in:**
+- Python, Bash & Linux
+- Ansible & Terraform
+- AWS & OpenShift
+- CI/CD & DevSecOps Security
+
+🚀 **What I'm working on:** Hands-on automation, infrastructure, and security projects.
+
+📚 **Currently studying:** AWS Solutions Architect Associate
+
 - 👩🏽‍💻 I successfully completed the Zero to Merge Incubator, a four-week intensive program designed by the [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/). The program equips participants with the skills and knowledge required to work on various cloud native open source projects and effectively engage with CNCF project maintainers, identify challenges within the cloud native ecosystem, collaborate on open GitHub issues, and contribute through Pull Requests (PRs). 
 
 - 🙋🏽‍♀️ Pronouns: she/her
-- 📧 Email: stacey.graham1106@gmail.com
+- 📧 Email: staceyg1106@proton.me
 
 ### :earth_americas: Things I love to do outside of coding:
 
@@ -30,10 +38,8 @@
 
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/Staceyluvstech" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/staceygraham1106/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="" height="30" width="40" /></a>
-</p>
+
+🔗 [LinkedIn](https://www.linkedin.com/in/staceygraham1106) | [GitHub Projects](https://github.com/StashaG?tab=repositories)
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
